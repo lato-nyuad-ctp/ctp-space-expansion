@@ -1,0 +1,1739 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="445mm"
+   height="400mm"
+   viewBox="-220 -181 445 400"
+   version="1.1"
+   id="svg139"
+   sodipodi:docname="C1_Void_380m2_layers.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs139" />
+  <sodipodi:namedview
+     id="namedview139"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.74480208"
+     inkscape:cx="841.16306"
+     inkscape:cy="541.08334"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="3833"
+     inkscape:window-y="1053"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="l-title" />
+  <rect
+     x="-220"
+     y="-181"
+     width="445"
+     height="400"
+     fill="#ffffff"
+     id="rect1" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="01 Outline C1 Void (purple)"
+     id="l-outline">
+    <path
+       d="M -157.2,-52.8 L 150.7,-120.9 L 164.5,-61.6 L 165.1,-7.3 L 82.6,-10.1 L 81.5,30.3 L 18.3,30.3 L 18.3,50.3 L -71.4,50.8 L -147.8,69.1 L -160.0,17.0 L -144.5,4.8 Z"
+       fill="#7b2cbf"
+       fill-opacity="0.35"
+       stroke="#57068c"
+       stroke-width="1.2"
+       id="path1" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="01b Grid 0.5 m (floor area, major every 5 m)"
+     id="l-grid"
+     style="display:none">
+    <path
+       id="grid-minor"
+       d="M -160,17.1 V 17 m 5,21.4 V 13.1 m 0,-55.7 v -10.6 m 10,121.6 V 5.2 m 0,-2.6 v -58.1 m 5,122.7 V -56.6 M -135,66 V -57.7 m 5,122.5 V -58.8 m 5,122.4 V -59.9 m 5,122.3 V -61 m 5,122.2 V -62.1 M -110,60 V -63.2 m 5,122 V -64.3 m 10,120.8 v -123 m 5,121.8 V -67.6 m 5,121.7 V -68.7 m 5,121.6 V -69.8 m 5,121.5 V -70.9 m 5,121.7 V -72.1 m 5,122.9 v -124 m 5,123.9 v -125 m 5,125 V -75.4 m 10,126 V -77.6 m 5,128.2 V -78.7 m 5,129.3 V -79.8 m 5,130.4 V -80.9 m 5,131.4 V -82 m 5,132.5 V -83.1 m 5,133.6 V -84.2 m 5,134.6 V -85.3 M -5,50.4 V -86.4 M 5,50.3 V -88.6 M 10,50.3 V -89.8 M 15,50.3 V -90.9 M 20,30.3 V -92 M 25,30.3 V -93.1 M 30,30.3 V -94.2 M 35,30.3 V -95.3 M 40,30.3 V -96.4 M 45,30.3 V -97.5 M 55,30.3 v -130 m 5,130 V -100.8 M 65,30.3 V -101.9 M 70,30.3 V -103 m 5,133.3 v -134.4 m 5,134.4 v -135.5 m 5,95.2 v -96.3 m 5,96.4 v -97.6 m 5,97.8 v -98.9 m 10,99.2 v -101.4 m 5,101.6 V -111.9 M 115,-9 v -104 m 5,104.1 v -105.2 m 5,105.4 v -106.5 m 5,106.7 v -107.8 m 5,107.9 v -109 m 5,109.2 V -118.5 M 145,-8 v -111.6 m 10,111.9 v -94.7 m 5,94.9 V -81 m 5,73.7 v -8.9 M -148.8,65 h 18.1 M -150,60 h 40.2 m -41.3,-5 h 62.2 M -153.5,45 H 18.3 M -154.6,40 H 18.3 M -155.8,35 H 18.3 M -157,30 H 81.5 M -158.1,25 H 81.6 m -240.9,-5 h 241 M -157.4,15 H 81.9 m -233,-5 H 82 M -144.7,5 H 82.2 M -146.7,-5 H 82.4 m -230.2,-5 H 82.6 m 3.2,0 h 79.3 m -314,-5 H 165 m -315,-5 h 315 m -316.1,-5 h 316 m -317.1,-5 h 317.1 m -318.2,-5 h 318.1 m -319.2,-5 h 319.2 m -320.3,-5 h 320.2 m -311.8,-10 h 311.7 m -289.1,-5 h 289.1 m -266.5,-5 h 265.6 m -243,-5 h 241.9 m -219.3,-5 h 218.1 m -195.5,-5 h 194.3 m -171.7,-5 h 170.6 m -148,-5 H 157.9 M 33.7,-95 h 123 m -77.8,-10 h 75.5 m -52.9,-5 h 51.7 m -29.1,-5 h 28 m -5.4,-5 h 4.2"
+       stroke="#9ca3af"
+       stroke-width="0.15"
+       fill="none" />
+    <path
+       id="grid-major"
+       d="M -150,59.8 V 9.2 m 0,-29.2 v -34.4 m 50,112.1 V -65.4 M -50,50.7 V -76.5 M 0,50.4 V -87.5 M 50,30.3 V -98.6 m 50,89.1 V -109.7 M 150,-7.8 V -120.7 M -152.3,50 H 18.3 M -145.6,0 H 82.3 M -156.6,-50 H 164.7 M 56.3,-100 h 99.3"
+       stroke="#6b7280"
+       stroke-width="0.35"
+       fill="none" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="01c Grid 0.5 m parallel to 31.54 m wall (12.5 deg, origin at wall start)"
+     id="l-grid-wall">
+    <path
+       id="gridw-minor"
+       d="M -145.8,68.6 L -157.6,15.1 M -140.9,67.4 L -153.2,11.7 M -136.0,66.2 L -148.9,8.3 M -126.3,63.9 L -152.4,-53.8 M -121.4,62.8 L -147.5,-54.9 M -116.6,61.6 L -142.6,-56.0 M -111.7,60.4 L -137.7,-57.1 M -106.9,59.3 L -132.8,-58.2 M -102.0,58.1 L -128.0,-59.2 M -97.1,56.9 L -123.1,-60.3 M -92.3,55.8 L -118.2,-61.4 M -87.4,54.6 L -113.3,-62.5 M -77.7,52.3 L -103.5,-64.6 M -72.8,51.1 L -98.7,-65.7 M -67.8,50.8 L -93.8,-66.8 M -62.7,50.7 L -88.9,-67.9 M -57.5,50.7 L -84.0,-69.0 M -52.4,50.7 L -79.1,-70.0 M -47.3,50.6 L -74.3,-71.1 M -42.2,50.6 L -69.4,-72.2 M -37.1,50.6 L -64.5,-73.3 M -26.9,50.5 L -54.7,-75.4 M -21.7,50.5 L -49.8,-76.5 M -16.6,50.5 L -45.0,-77.6 M -11.5,50.4 L -40.1,-78.7 M -6.4,50.4 L -35.2,-79.8 M -1.3,50.4 L -30.3,-80.8 M 3.8,50.3 L -25.4,-81.9 M 8.9,50.3 L -20.6,-83.0 M 14.0,50.3 L -15.7,-84.1 M 19.9,30.3 L -5.9,-86.2 M 25.0,30.3 L -1.0,-87.3 M 30.1,30.3 L 3.9,-88.4 M 35.2,30.3 L 8.7,-89.5 M 40.4,30.3 L 13.6,-90.6 M 45.5,30.3 L 18.5,-91.6 M 50.6,30.3 L 23.4,-92.7 M 55.7,30.3 L 28.3,-93.8 M 60.8,30.3 L 33.1,-94.9 M 71.1,30.3 L 42.9,-97.0 M 76.2,30.3 L 47.8,-98.1 M 81.3,30.3 L 52.7,-99.2 M 82.0,10.1 L 57.5,-100.3 M 82.6,-10.1 L 62.4,-101.4 M 87.8,-9.9 L 67.3,-102.4 M 92.9,-9.8 L 72.2,-103.5 M 98.1,-9.6 L 77.1,-104.6 M 103.3,-9.4 L 82.0,-105.7 M 113.6,-9.1 L 91.7,-107.8 M 118.7,-8.9 L 96.6,-108.9 M 123.9,-8.7 L 101.5,-110.0 M 129.0,-8.6 L 106.4,-111.1 M 134.2,-8.4 L 111.2,-112.2 M 139.4,-8.2 L 116.1,-113.2 M 144.5,-8.0 L 121.0,-114.3 M 149.7,-7.9 L 125.9,-115.4 M 154.8,-7.7 L 130.8,-116.5 M 165.0,-7.9 L 140.5,-118.6 M 164.8,-32.2 L 145.4,-119.7 M 164.5,-56.4 L 150.3,-120.8 M 1.7,50.3 L 18.3,46.7 M -22.1,50.5 L 18.3,41.5 M 69.1,30.3 L 81.5,27.6 M -45.9,50.6 L 18.3,36.4 M 45.9,30.3 L 81.6,22.4 M -148.1,68.1 L -91.4,55.6 M -69.7,50.8 L 18.3,31.3 M 22.8,30.3 L 81.8,17.3 M -149.2,63.2 L 81.9,12.1 M -150.3,58.4 L 82.1,7.0 M 149.1,-7.9 L 165.0,-11.4 M -151.5,53.5 L 82.2,1.8 M 129.0,-8.6 L 164.9,-16.5 M -153.8,43.8 L 82.5,-8.5 M 88.8,-9.9 L 164.8,-26.7 M -154.9,38.9 L 164.8,-31.8 M -156.0,34.0 L 164.7,-36.9 M -157.2,29.2 L 164.7,-42.0 M -158.3,24.3 L 164.6,-47.2 M -159.4,19.4 L 164.6,-52.3 M -155.4,13.4 L 164.5,-57.4 M -146.4,6.3 L 164.3,-62.4 M -145.4,1.0 L 163.2,-67.3 M -147.5,-8.8 L 160.9,-77.1 M -148.6,-13.7 L 159.7,-81.9 M -149.7,-18.6 L 158.6,-86.8 M -150.8,-23.5 L 157.5,-91.7 M -151.8,-28.3 L 156.3,-96.5 M -152.9,-33.2 L 155.2,-101.4 M -154.0,-38.1 L 154.1,-106.3 M -155.1,-43.0 L 152.9,-111.1 M -156.2,-47.9 L 151.8,-116.0"
+       stroke="#0891b2"
+       stroke-opacity="0.7"
+       stroke-width="0.15"
+       fill="none" />
+    <path
+       id="gridw-major"
+       d="M -131.2,65.1 L -157.2,-52.8 M -82.5,53.5 L -108.4,-63.6 M -32.0,50.6 L -59.6,-74.4 M 18.3,46.3 L -10.8,-85.2 M 66.0,30.3 L 38.0,-96.0 M 108.4,-9.2 L 86.8,-106.8 M 160.0,-7.5 L 135.7,-117.6 M -152.6,48.6 L 82.3,-3.3 M 108.9,-9.2 L 164.9,-21.6 M -146.5,-3.9 L 162.0,-72.2"
+       stroke="#0e7490"
+       stroke-width="0.35"
+       fill="none" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="02 Benches 67 (1.8 x 0.8 m)"
+     id="l-benches"
+     style="display:none">
+    <path
+       d="m -146.4,69.1 7.7,-2 -4.5,-17.4 -7.7,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path2" />
+    <path
+       d="m -150.9,51.6 7.7,-1.9 -4.4,-17.5 -7.8,2 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path3" />
+    <path
+       d="m -155.4,34.2 7.8,-2 -4.5,-17.4 -7.7,2 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path4" />
+    <path
+       d="m -119.3,62.1 7.7,-2 -4.4,-17.4 -7.8,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path5" />
+    <path
+       d="m -123.8,44.6 7.8,-1.9 -4.5,-17.5 -7.8,2 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path6" />
+    <path
+       d="m -111.6,60.1 7.8,-2 -4.5,-17.4 -7.7,2 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path7" />
+    <path
+       d="m -116,42.7 7.7,-2 -4.5,-17.5 -7.7,2 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path8" />
+    <path
+       d="m -84.4,53.2 7.7,-2.1 -4.5,-17.4 -7.7,2 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path9" />
+    <path
+       d="m -88.9,35.7 7.7,-2 -4.4,-17.4 -7.8,2 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path10" />
+    <path
+       d="m -76.7,51.1 7.8,-1.9 -4.5,-17.5 -7.8,2 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path11" />
+    <path
+       d="m -81.2,33.7 7.8,-2 -4.5,-17.4 -7.7,2 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path12" />
+    <path
+       d="m -142.2,3.5 7.8,-1.8 -4.1,-17.6 -7.9,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path13" />
+    <path
+       d="m -146.4,-14.1 7.9,-1.8 -4.2,-17.5 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path14" />
+    <path
+       d="m -150.5,-31.6 7.8,-1.8 -4.1,-17.6 -7.8,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path15" />
+    <path
+       d="m -114.9,-3 7.7,-1.8 -4.1,-17.5 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path16" />
+    <path
+       d="m -119.1,-20.5 7.8,-1.8 -4.1,-17.6 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path17" />
+    <path
+       d="m -123.2,-38.1 7.8,-1.8 -4.2,-17.5 -7.7,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path18" />
+    <path
+       d="m -107.2,-4.8 7.9,-1.9 -4.2,-17.5 -7.8,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path19" />
+    <path
+       d="m -111.3,-22.3 7.8,-1.9 -4.1,-17.5 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path20" />
+    <path
+       d="m -115.4,-39.9 7.8,-1.8 -4.2,-17.5 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path21" />
+    <path
+       d="m -79.9,-11.3 7.8,-1.8 -4.2,-17.5 -7.7,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path22" />
+    <path
+       d="m -84,-28.8 7.7,-1.8 -4.1,-17.6 -7.7,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path23" />
+    <path
+       d="m -88.1,-46.3 7.7,-1.9 -4.1,-17.5 -7.8,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path24" />
+    <path
+       d="m -72.1,-13.1 7.8,-1.9 -4.1,-17.5 -7.9,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path25" />
+    <path
+       d="m -76.3,-30.6 7.9,-1.9 -4.2,-17.5 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path26" />
+    <path
+       d="m -80.4,-48.2 7.8,-1.8 -4.2,-17.5 -7.7,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path27" />
+    <path
+       d="m -44.8,-19.5 7.8,-1.9 -4.2,-17.5 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path28" />
+    <path
+       d="m -49,-37.1 7.8,-1.8 -4.2,-17.5 -7.7,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path29" />
+    <path
+       d="m -53.1,-54.6 7.7,-1.8 -4.1,-17.6 -7.7,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path30" />
+    <path
+       d="m -37,-21.4 7.7,-1.8 -4.1,-17.6 -7.8,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path31" />
+    <path
+       d="m -41.2,-38.9 7.8,-1.9 -4.1,-17.5 -7.9,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path32" />
+    <path
+       d="m -45.4,-56.4 7.9,-1.9 -4.2,-17.5 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path33" />
+    <path
+       d="m -9.8,-27.8 7.8,-1.9 -4.2,-17.5 -7.7,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path34" />
+    <path
+       d="m -13.9,-45.4 7.7,-1.8 -4.1,-17.6 -7.8,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path35" />
+    <path
+       d="m -18.1,-62.9 7.8,-1.9 -4.1,-17.4 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path36" />
+    <path
+       d="M -2,-29.7 5.8,-31.5 1.6,-49 -6.2,-47.2 Z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path37" />
+    <path
+       d="m -6.2,-47.2 7.8,-1.8 -4.1,-17.6 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path38" />
+    <path
+       d="m -10.3,-64.8 7.8,-1.8 -4.2,-17.5 -7.7,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path39" />
+    <path
+       d="m 25.2,-36.2 7.9,-1.8 -4.3,-17.5 -7.7,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path40" />
+    <path
+       d="M 21.1,-53.6 28.8,-55.5 24.7,-73 17,-71.2 Z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path41" />
+    <path
+       d="m 17,-71.2 7.7,-1.8 -4.1,-17.5 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path42" />
+    <path
+       d="m 33.1,-38 7.7,-1.8 -4.1,-17.5 -7.9,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path43" />
+    <path
+       d="m 28.8,-55.5 7.9,-1.8 -4.1,-17.6 -7.9,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path44" />
+    <path
+       d="m 24.7,-73 7.9,-1.9 -4.2,-17.4 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path45" />
+    <path
+       d="m 56.1,-62 7.8,-1.8 -4.1,-17.5 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path46" />
+    <path
+       d="m 52,-79.5 7.8,-1.8 -4.2,-17.5 -7.7,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path47" />
+    <path
+       d="m 68.1,-46.2 7.8,-1.9 -4.2,-17.6 -7.8,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path48" />
+    <path
+       d="m 63.9,-63.8 7.8,-1.9 -4.1,-17.4 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path49" />
+    <path
+       d="m 59.8,-81.3 7.8,-1.8 -4.2,-17.6 -7.8,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path50" />
+    <path
+       d="m 95.3,-52.7 7.8,-1.8 -4.2,-17.6 -7.7,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path51" />
+    <path
+       d="m 91.2,-70.2 7.7,-1.9 -4.1,-17.5 -7.7,1.9 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path52" />
+    <path
+       d="m 87.1,-87.7 7.7,-1.9 -4.1,-17.5 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path53" />
+    <path
+       d="m 60.3,-44.4 7.8,-1.8 -4.2,-17.6 -7.8,1.8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path54" />
+    <path
+       d="m 72.3,30.2 h 7.9 V 12.1 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path55" />
+    <path
+       d="m 72.2,12.1 h 8 V -5.8 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path56" />
+    <path
+       d="m 44.2,30.2 h 8 V 12.1 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path57" />
+    <path
+       d="m 44.2,12.1 h 8 V -5.8 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path58" />
+    <path
+       d="m 36.2,30.2 h 8 V 12.1 l -8,0.1 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path59" />
+    <path
+       d="m 36.2,12.2 8,-0.1 V -5.8 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path60" />
+    <path
+       d="m 8.2,30.2 h 8 V 12.1 l -8,0.1 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path61" />
+    <path
+       d="m 8.2,12.2 8,-0.1 V -5.8 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path62" />
+    <path
+       d="m 0.2,30.2 h 8 v -18 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path63" />
+    <path
+       d="m 0.2,12.2 h 8 v -18 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path64" />
+    <path
+       d="m -27.8,30.2 h 8 v -18 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path65" />
+    <path
+       d="m -27.8,12.2 h 8 v -18 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path66" />
+    <path
+       d="m -35.8,30.2 h 8 v -18 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path67" />
+    <path
+       d="m -35.8,12.2 h 8 v -18 h -8 z"
+       fill="#ffffff"
+       fill-opacity="0.55"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       id="path68" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="03 Dimensions - wall lengths"
+     id="l-walls">
+    <path
+       d="M -157.2,-52.8 L -159.8,-64.5 L 148.1,-132.6 L 150.7,-120.9"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path69" />
+    <text
+       x="-7.8"
+       y="-104.3"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text69">31.54 m</text>
+    <path
+       d="M 150.7,-120.9 L 162.4,-123.6 L 176.2,-64.3 L 164.5,-61.6"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path70" />
+    <text
+       x="178.1"
+       y="-93.0"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text70">6.09 m</text>
+    <path
+       d="M 164.5,-61.6 L 176.5,-61.7 L 177.1,-7.5 L 165.1,-7.3"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path71" />
+    <text
+       x="185.8"
+       y="-31.7"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text71">5.43 m</text>
+    <path
+       d="M 165.1,-7.3 L 164.7,4.7 L 82.2,1.9 L 82.6,-10.1"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path72" />
+    <text
+       x="123.1"
+       y="15.3"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text72">8.26 m</text>
+    <path
+       d="M 82.6,-10.1 L 94.6,-9.8 L 93.5,30.6 L 81.5,30.3"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path73" />
+    <text
+       x="103.0"
+       y="13.7"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text73">4.04 m</text>
+    <path
+       d="M 81.5,30.3 L 81.5,42.3 L 18.3,42.3 L 18.3,30.3"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path74" />
+    <text
+       x="49.9"
+       y="54.3"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text74">6.31 m</text>
+    <path
+       d="M 18.3,30.3 L 30.3,30.3 L 30.3,50.3 L 18.3,50.3"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path75" />
+    <text
+       x="39.3"
+       y="43.3"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text75">1.99 m</text>
+    <path
+       d="M 18.3,50.3 L 18.4,62.3 L -71.3,62.8 L -71.4,50.8"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path76" />
+    <text
+       x="-26.4"
+       y="74.5"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text76">8.97 m</text>
+    <path
+       d="M -71.4,50.8 L -68.6,62.5 L -145.0,80.8 L -147.8,69.1"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path77" />
+    <text
+       x="-104.7"
+       y="83.4"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text77">7.86 m</text>
+    <path
+       d="M -147.8,69.1 L -159.5,71.8 L -171.7,19.8 L -160.0,17.0"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path78" />
+    <text
+       x="-174.4"
+       y="50.8"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text78">5.35 m</text>
+    <path
+       d="M -160.0,17.0 L -167.4,7.6 L -151.9,-4.6 L -144.5,4.8"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path79" />
+    <text
+       x="-165.2"
+       y="-2.6"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text79">1.97 m</text>
+    <path
+       d="M -144.5,4.8 L -156.2,7.4 L -169.0,-50.2 L -157.2,-52.8"
+       fill="none"
+       stroke="#2563eb"
+       stroke-width="0.5"
+       id="path80" />
+    <text
+       x="-171.4"
+       y="-16.4"
+       font-size="5"
+       text-anchor="middle"
+       fill="#2563eb"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text80">5.90 m</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="04 Dimensions - bench to bench gaps"
+     id="l-gaps"
+     style="display:none">
+    <path
+       d="m -142.2,3.5 -9.9,11.3"
+       stroke="#16a34a"
+       stroke-width="0.6"
+       fill="none"
+       id="path81" />
+    <circle
+       cx="-142.2"
+       cy="3.5"
+       r="1"
+       fill="#16a34a"
+       id="circle81" />
+    <circle
+       cx="-152.10001"
+       cy="14.8"
+       r="1"
+       fill="#16a34a"
+       id="circle82" />
+    <text
+       x="-147.10001"
+       y="17.1"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#16a34a"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text82">1.51 m</text>
+    <path
+       d="m -93.4,18.3 -19.4,4.9"
+       stroke="#16a34a"
+       stroke-width="0.6"
+       fill="none"
+       id="path82" />
+    <circle
+       cx="-93.400002"
+       cy="18.299999"
+       r="1"
+       fill="#16a34a"
+       id="circle83" />
+    <circle
+       cx="-112.8"
+       cy="23.200001"
+       r="1"
+       fill="#16a34a"
+       id="circle84" />
+    <text
+       x="-103.1"
+       y="28.799999"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#16a34a"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text84">2.00 m</text>
+    <path
+       d="m -119.1,-20.5 -19.5,4.6"
+       stroke="#16a34a"
+       stroke-width="0.6"
+       fill="none"
+       id="path84" />
+    <circle
+       cx="-119.1"
+       cy="-20.5"
+       r="1"
+       fill="#16a34a"
+       id="circle85" />
+    <circle
+       cx="-138.60001"
+       cy="-15.9"
+       r="1"
+       fill="#16a34a"
+       id="circle86" />
+    <text
+       x="-128.8"
+       y="-10.2"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#16a34a"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text86">2.00 m</text>
+    <path
+       d="m -79.9,-11.3 -19.4,4.6"
+       stroke="#16a34a"
+       stroke-width="0.6"
+       fill="none"
+       id="path86" />
+    <circle
+       cx="-79.900002"
+       cy="-11.3"
+       r="1"
+       fill="#16a34a"
+       id="circle87" />
+    <circle
+       cx="-99.300003"
+       cy="-6.6999998"
+       r="1"
+       fill="#16a34a"
+       id="circle88" />
+    <text
+       x="-89.599998"
+       y="-1"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#16a34a"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text88">2.00 m</text>
+    <path
+       d="m -35.8,-5.8 -3.6,-15"
+       stroke="#16a34a"
+       stroke-width="0.6"
+       fill="none"
+       id="path88" />
+    <circle
+       cx="-35.799999"
+       cy="-5.8000002"
+       r="1"
+       fill="#16a34a"
+       id="circle89" />
+    <circle
+       cx="-39.400002"
+       cy="-20.799999"
+       r="1"
+       fill="#16a34a"
+       id="circle90" />
+    <text
+       x="-37.599998"
+       y="-5.3000002"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#16a34a"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text90">1.54 m</text>
+    <path
+       d="m -18.1,-62.9 -19.4,4.6"
+       stroke="#16a34a"
+       stroke-width="0.6"
+       fill="none"
+       id="path90" />
+    <circle
+       cx="-18.1"
+       cy="-62.900002"
+       r="1"
+       fill="#16a34a"
+       id="circle91" />
+    <circle
+       cx="-37.5"
+       cy="-58.299999"
+       r="1"
+       fill="#16a34a"
+       id="circle92" />
+    <text
+       x="-27.799999"
+       y="-52.599998"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#16a34a"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text92">2.00 m</text>
+    <path
+       d="m 56.1,-62 -19.4,4.6"
+       stroke="#16a34a"
+       stroke-width="0.6"
+       fill="none"
+       id="path92" />
+    <circle
+       cx="56.099998"
+       cy="-62"
+       r="1"
+       fill="#16a34a"
+       id="circle93" />
+    <circle
+       cx="36.700001"
+       cy="-57.400002"
+       r="1"
+       fill="#16a34a"
+       id="circle94" />
+    <text
+       x="46.400002"
+       y="-51.700001"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#16a34a"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text94">2.00 m</text>
+    <path
+       d="m 95.3,-52.7 -19.4,4.6"
+       stroke="#16a34a"
+       stroke-width="0.6"
+       fill="none"
+       id="path94" />
+    <circle
+       cx="95.300003"
+       cy="-52.700001"
+       r="1"
+       fill="#16a34a"
+       id="circle95" />
+    <circle
+       cx="75.900002"
+       cy="-48.099998"
+       r="1"
+       fill="#16a34a"
+       id="circle96" />
+    <text
+       x="85.599998"
+       y="-42.400002"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#16a34a"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text96">2.00 m</text>
+    <path
+       d="m 72.2,12.1 h -20"
+       stroke="#16a34a"
+       stroke-width="0.6"
+       fill="none"
+       id="path96" />
+    <circle
+       cx="72.199997"
+       cy="12.1"
+       r="1"
+       fill="#16a34a"
+       id="circle97" />
+    <circle
+       cx="52.200001"
+       cy="12.1"
+       r="1"
+       fill="#16a34a"
+       id="circle98" />
+    <text
+       x="62.200001"
+       y="20.1"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#16a34a"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text98">2.00 m</text>
+    <path
+       d="m 16.2,30.2 h 20"
+       stroke="#16a34a"
+       stroke-width="0.6"
+       fill="none"
+       id="path98" />
+    <circle
+       cx="16.200001"
+       cy="30.200001"
+       r="1"
+       fill="#16a34a"
+       id="circle99" />
+    <circle
+       cx="36.200001"
+       cy="30.200001"
+       r="1"
+       fill="#16a34a"
+       id="circle100" />
+    <text
+       x="26.200001"
+       y="38.200001"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#16a34a"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text100">2.00 m</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="05 Dimensions - bench to wall clearance"
+     id="l-clear"
+     style="display:none">
+    <path
+       d="m -159.8,16.8 v 0.1"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path100" />
+    <circle
+       cx="-159.8"
+       cy="16.799999"
+       r="1"
+       fill="#ea580c"
+       id="circle101" />
+    <circle
+       cx="-159.8"
+       cy="16.9"
+       r="1"
+       fill="#ea580c"
+       id="circle102" />
+    <text
+       x="-159.8"
+       y="24.799999"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text102">0.01 m</text>
+    <path
+       d="m -119.3,62.1 v 0.2"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path102" />
+    <circle
+       cx="-119.3"
+       cy="62.099998"
+       r="1"
+       fill="#ea580c"
+       id="circle103" />
+    <circle
+       cx="-119.3"
+       cy="62.299999"
+       r="1"
+       fill="#ea580c"
+       id="circle104" />
+    <text
+       x="-119.3"
+       y="70.199997"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text104">0.02 m</text>
+    <path
+       d="m -84.4,53.2 0.1,0.7"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path104" />
+    <circle
+       cx="-84.400002"
+       cy="53.200001"
+       r="1"
+       fill="#ea580c"
+       id="circle105" />
+    <circle
+       cx="-84.300003"
+       cy="53.900002"
+       r="1"
+       fill="#ea580c"
+       id="circle106" />
+    <text
+       x="-84.400002"
+       y="61.5"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text106">0.07 m</text>
+    <path
+       d="m -154.6,-49.1 -1.7,0.4"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path106" />
+    <circle
+       cx="-154.60001"
+       cy="-49.099998"
+       r="1"
+       fill="#ea580c"
+       id="circle107" />
+    <circle
+       cx="-156.3"
+       cy="-48.700001"
+       r="1"
+       fill="#ea580c"
+       id="circle108" />
+    <text
+       x="-155.5"
+       y="-40.900002"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text108">0.18 m</text>
+    <path
+       d="m -111.8,-59.2 -0.7,-3.4"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path108" />
+    <circle
+       cx="-111.8"
+       cy="-59.200001"
+       r="1"
+       fill="#ea580c"
+       id="circle109" />
+    <circle
+       cx="-112.5"
+       cy="-62.599998"
+       r="1"
+       fill="#ea580c"
+       id="circle110" />
+    <text
+       x="-112.2"
+       y="-52.900002"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text110">0.35 m</text>
+    <path
+       d="m -76.8,-67.5 -0.6,-2.9"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path110" />
+    <circle
+       cx="-76.800003"
+       cy="-67.5"
+       r="1"
+       fill="#ea580c"
+       id="circle111" />
+    <circle
+       cx="-77.400002"
+       cy="-70.400002"
+       r="1"
+       fill="#ea580c"
+       id="circle112" />
+    <text
+       x="-77.099998"
+       y="-61"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text112">0.29 m</text>
+    <path
+       d="m -41.7,-75.8 -0.5,-2.4"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path112" />
+    <circle
+       cx="-41.700001"
+       cy="-75.800003"
+       r="1"
+       fill="#ea580c"
+       id="circle113" />
+    <circle
+       cx="-42.200001"
+       cy="-78.199997"
+       r="1"
+       fill="#ea580c"
+       id="circle114" />
+    <text
+       x="-41.900002"
+       y="-69"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text114">0.25 m</text>
+    <path
+       d="M -6.7,-84.1 -7.1,-86"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path114" />
+    <circle
+       cx="-6.6999998"
+       cy="-84.099998"
+       r="1"
+       fill="#ea580c"
+       id="circle115" />
+    <circle
+       cx="-7.0999999"
+       cy="-86"
+       r="1"
+       fill="#ea580c"
+       id="circle116" />
+    <text
+       x="-6.9000001"
+       y="-77"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text116">0.19 m</text>
+    <path
+       d="m 28.4,-92.3 -0.3,-1.5"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path116" />
+    <circle
+       cx="28.4"
+       cy="-92.300003"
+       r="1"
+       fill="#ea580c"
+       id="circle117" />
+    <circle
+       cx="28.1"
+       cy="-93.800003"
+       r="1"
+       fill="#ea580c"
+       id="circle118" />
+    <text
+       x="28.200001"
+       y="-85"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text118">0.14 m</text>
+    <path
+       d="m 63.4,-100.7 -0.1,-0.8"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path118" />
+    <circle
+       cx="63.400002"
+       cy="-100.7"
+       r="1"
+       fill="#ea580c"
+       id="circle119" />
+    <circle
+       cx="63.299999"
+       cy="-101.5"
+       r="1"
+       fill="#ea580c"
+       id="circle120" />
+    <text
+       x="63.400002"
+       y="-93.099998"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text120">0.09 m</text>
+    <path
+       d="m 90.7,-107.1 -0.1,-0.5"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path120" />
+    <circle
+       cx="90.699997"
+       cy="-107.1"
+       r="1"
+       fill="#ea580c"
+       id="circle121" />
+    <circle
+       cx="90.599998"
+       cy="-107.6"
+       r="1"
+       fill="#ea580c"
+       id="circle122" />
+    <text
+       x="90.699997"
+       y="-99.300003"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text122">0.05 m</text>
+    <path
+       d="m 72.3,30.2 v 0.1"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path122" />
+    <circle
+       cx="72.300003"
+       cy="30.200001"
+       r="1"
+       fill="#ea580c"
+       id="circle123" />
+    <circle
+       cx="72.300003"
+       cy="30.299999"
+       r="1"
+       fill="#ea580c"
+       id="circle124" />
+    <text
+       x="72.300003"
+       y="38.200001"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text124">0.02 m</text>
+    <path
+       d="m 44.2,30.2 v 0.1"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path124" />
+    <circle
+       cx="44.200001"
+       cy="30.200001"
+       r="1"
+       fill="#ea580c"
+       id="circle125" />
+    <circle
+       cx="44.200001"
+       cy="30.299999"
+       r="1"
+       fill="#ea580c"
+       id="circle126" />
+    <text
+       x="44.200001"
+       y="38.200001"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text126">0.02 m</text>
+    <path
+       d="m 16.2,30.2 2.1,0.1"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path126" />
+    <circle
+       cx="16.200001"
+       cy="30.200001"
+       r="1"
+       fill="#ea580c"
+       id="circle127" />
+    <circle
+       cx="18.299999"
+       cy="30.299999"
+       r="1"
+       fill="#ea580c"
+       id="circle128" />
+    <text
+       x="17.299999"
+       y="38.200001"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text128">0.21 m</text>
+    <path
+       d="m -19.8,30.2 0.1,20.3"
+       stroke="#ea580c"
+       stroke-width="0.6"
+       fill="none"
+       id="path128" />
+    <circle
+       cx="-19.799999"
+       cy="30.200001"
+       r="1"
+       fill="#ea580c"
+       id="circle129" />
+    <circle
+       cx="-19.700001"
+       cy="50.5"
+       r="1"
+       fill="#ea580c"
+       id="circle130" />
+    <text
+       x="-19.700001"
+       y="48.299999"
+       font-size="4.5px"
+       text-anchor="middle"
+       fill="#ea580c"
+       font-family="'Segoe UI', Arial, sans-serif"
+       font-weight="600"
+       stroke="#ffffff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text130">2.03 m</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="06 Dimensions - overall"
+     id="l-overall">
+    <path
+       d="M -160.0,89.1 L 165.1,89.1"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       fill="none"
+       id="path130" />
+    <text
+       x="2.5"
+       y="97.1"
+       font-size="5.5"
+       text-anchor="middle"
+       fill="#dc2626"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text131">32.5 m</text>
+    <path
+       d="M 185.1,69.1 L 185.1,-120.9"
+       stroke="#dc2626"
+       stroke-width="0.6"
+       fill="none"
+       id="path131" />
+    <text
+       x="197.1"
+       y="-25.9"
+       font-size="5.5"
+       text-anchor="start"
+       fill="#dc2626"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text132">19.0 m</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="07 Scale bar"
+     id="l-scale">
+    <rect
+       x="-160.0"
+       y="126.6"
+       width="25.0"
+       height="5"
+       fill="#161a22"
+       stroke="#161a22"
+       stroke-width="0.5"
+       id="rect132" />
+    <rect
+       x="-135.0"
+       y="126.6"
+       width="25.0"
+       height="5"
+       fill="#fff"
+       stroke="#161a22"
+       stroke-width="0.5"
+       id="rect133" />
+    <rect
+       x="-110.0"
+       y="126.6"
+       width="25.0"
+       height="5"
+       fill="#161a22"
+       stroke="#161a22"
+       stroke-width="0.5"
+       id="rect134" />
+    <rect
+       x="-85.0"
+       y="126.6"
+       width="25.0"
+       height="5"
+       fill="#fff"
+       stroke="#161a22"
+       stroke-width="0.5"
+       id="rect135" />
+    <text
+       x="-160.0"
+       y="141.1"
+       font-size="5"
+       text-anchor="middle"
+       fill="#161a22"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text135">0</text>
+    <text
+       x="-110.0"
+       y="141.1"
+       font-size="5"
+       text-anchor="middle"
+       fill="#161a22"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text136">5</text>
+    <text
+       x="-60.0"
+       y="141.1"
+       font-size="5"
+       text-anchor="middle"
+       fill="#161a22"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text137">10 m</text>
+    <text
+       x="-110.0"
+       y="111.1"
+       font-size="4"
+       text-anchor="middle"
+       fill="#161a22"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text138">Scale bar 10 m (1 m = 10 units, 1:100 at mm)</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="08 Title"
+     id="l-title">
+    <text
+       x="-160.0"
+       y="-165.9"
+       font-size="6"
+       text-anchor="start"
+       fill="#161a22"
+       font-family="Segoe UI, Arial, sans-serif"
+       font-weight="600"
+       stroke="#fff"
+       stroke-width="1.6"
+       paint-order="stroke"
+       stroke-linejoin="round"
+       id="text139">C1 Void - Level 00 - up to 380 m2 (polygon by scale 383.9 m2). Drawing-derived, not surveyed.</text>
+  </g>
+</svg>

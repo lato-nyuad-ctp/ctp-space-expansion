@@ -1,0 +1,119 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Micro-fabrication CTP: transition to C1 Void, Level 00</title>
+<style>
+:root{--ink:#161a22;--ink2:#4b5363;--line:#e3e6eb;--accent:#57068c;--soft:#f1e8fa}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;font:14px/1.5 "Segoe UI",Inter,system-ui,sans-serif;color:var(--ink);background:#f5f6f8}
+#deck{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:50% 50%;background:#fff;overflow:hidden;box-shadow:0 8px 30px rgba(16,24,40,.12)}
+.band{z-index:5;position:absolute;left:0;right:0;top:0;height:80px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:0 28px}
+.band b{font-size:30px}.band small{display:block;color:#7a8292;font-size:17px;font-weight:400}.band .sp{flex:1}
+.band .cnt{text-align:right;font-size:20px;font-weight:600;color:var(--ink2);line-height:1.3}
+.band a.btn{font-size:17px;padding:9px 16px;text-decoration:none}
+.btn{border:1px solid #d4d8df;background:#fff;border-radius:8px;padding:10px 18px;font:600 17px "Segoe UI",sans-serif;color:var(--ink2);cursor:pointer;white-space:nowrap}.btn:hover{background:var(--soft)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:#fff}
+.rn{fill:#334155;font-weight:700;font-family:inherit}.dl{fill:#1e293b;font-weight:700;font-family:inherit;paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}
+.wl{stroke:#334155;stroke-linecap:square}
+.panel{position:absolute;top:92px;color:#7a8292;font-size:17px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+#cap{position:absolute;left:28px;right:28px;bottom:66px;height:140px}
+#cap h2{margin:0 0 4px;font-size:32px;color:var(--accent)}#cap p{margin:0;font-size:21px;color:var(--ink2);max-width:1100px;line-height:1.35}
+#ctl{position:absolute;right:28px;bottom:70px;display:flex;gap:8px}
+#bar{position:absolute;left:28px;right:28px;bottom:46px;height:6px;background:#e3e6eb;border-radius:4px}#bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:4px;transition:width .5s}
+.gh{opacity:0;transition:opacity .5s}.gh.on{opacity:.8}
+.legend{position:absolute;left:28px;top:806px;display:flex;gap:22px;font-size:16px;color:var(--ink2)}.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:7px;vertical-align:-2px}
+.foot{position:absolute;left:28px;right:28px;bottom:14px;display:flex;justify-content:space-between;font-size:14px;color:#7a8292}
+</style></head><body>
+<div id="deck">
+ <div class="band"><a class="btn" href="../index.html">&larr; Main page</a><div><b>Micro-fabrication CTP &rarr; C1 Void &middot; Level 00</b><small>Transition, device by device &middot; schematic, same scale for both plans</small></div><span class="sp"></span><div class="cnt"><span id="c1"></span><br><span id="c2"></span></div></div>
+ <div class="panel" style="left:60px">TODAY &middot; Micro-fabrication CTP &middot; 95.8 m&sup2;</div>
+ <div class="panel" style="left:673px">C1 VOID &middot; Level 00 cleanroom &middot; 88.8 m&sup2;</div>
+ <svg id="map" style="position:absolute;left:0;top:0" width="1600" height="737" viewBox="0 0 1600 737">
+  <g id="plans"><rect x="60.0" y="160.0" width="270.6" height="202.4" fill="#eab308" fill-opacity=".22"/>
+<text x="195.3" y="182.0" class="rn" text-anchor="middle" font-size="12">Photolitho room</text>
+<rect x="60.0" y="362.4" width="270.6" height="57.2" fill="#3b82f6" fill-opacity=".22"/>
+<text x="195.3" y="384.4" class="rn" text-anchor="middle" font-size="12">Corridor</text>
+<rect x="60.0" y="419.6" width="96.8" height="140.8" fill="#22c55e" fill-opacity=".22"/>
+<text x="108.4" y="441.6" class="rn" text-anchor="middle" font-size="12">1 Gowning</text>
+<rect x="156.8" y="419.6" width="173.8" height="140.8" fill="#0ea5e9" fill-opacity=".22"/>
+<text x="243.7" y="441.6" class="rn" text-anchor="middle" font-size="12">2 Metrology room</text>
+<rect x="330.6" y="160.0" width="192.7" height="400.4" fill="#8b5cf6" fill-opacity=".22"/>
+<text x="427.0" y="182.0" class="rn" text-anchor="middle" font-size="12">Etch &amp; deposition room</text>
+<line x1="56.7" y1="160.0" x2="284.4" y2="160.0" class="wl" stroke-width="6.6"/>
+<line x1="324.0" y1="160.0" x2="526.6" y2="160.0" class="wl" stroke-width="6.6"/>
+<line x1="56.7" y1="560.4" x2="88.6" y2="560.4" class="wl" stroke-width="6.6"/>
+<line x1="128.2" y1="560.4" x2="526.6" y2="560.4" class="wl" stroke-width="6.6"/>
+<line x1="60.0" y1="160.0" x2="60.0" y2="560.4" class="wl" stroke-width="6.6"/>
+<line x1="523.3" y1="160.0" x2="523.3" y2="560.4" class="wl" stroke-width="6.6"/>
+<line x1="330.6" y1="160.0" x2="330.6" y2="364.6" class="wl" stroke-width="6.6"/>
+<line x1="330.6" y1="404.2" x2="330.6" y2="560.4" class="wl" stroke-width="6.6"/>
+<line x1="56.7" y1="362.4" x2="244.8" y2="362.4" class="wl" stroke-width="6.6"/>
+<line x1="284.4" y1="362.4" x2="333.9" y2="362.4" class="wl" stroke-width="6.6"/>
+<line x1="56.7" y1="419.6" x2="167.8" y2="419.6" class="wl" stroke-width="6.6"/>
+<line x1="207.4" y1="419.6" x2="333.9" y2="419.6" class="wl" stroke-width="6.6"/>
+<line x1="156.8" y1="419.6" x2="156.8" y2="430.6" class="wl" stroke-width="6.6"/>
+<line x1="156.8" y1="472.4" x2="156.8" y2="560.4" class="wl" stroke-width="6.6"/>
+<line x1="88.6" y1="560.4" x2="128.2" y2="560.4" stroke="#16a34a" stroke-width="3"/>
+<line x1="244.8" y1="362.4" x2="284.4" y2="362.4" stroke="#7c3aed" stroke-width="3" stroke-dasharray="5 4"/>
+<line x1="284.4" y1="160.0" x2="324.0" y2="160.0" stroke="#16a34a" stroke-width="3"/>
+<line x1="156.8" y1="430.6" x2="156.8" y2="472.4" stroke="#7c3aed" stroke-width="3" stroke-dasharray="5 4"/>
+<line x1="167.8" y1="419.6" x2="207.4" y2="419.6" stroke="#7c3aed" stroke-width="3" stroke-dasharray="5 4"/>
+<line x1="330.6" y1="364.6" x2="330.6" y2="404.2" stroke="#7c3aed" stroke-width="3" stroke-dasharray="5 4"/> <rect x="686.5" y="168.8" width="167.2" height="255.2" fill="#16a34a" fill-opacity=".16" stroke="#16a34a" stroke-width="2" stroke-opacity=".9"/>
+<text x="770.1" y="416.0" class="rn" text-anchor="middle" font-size="12">E-beam room (ISO 6)</text>
+<rect x="862.5" y="168.8" width="233.2" height="253.0" fill="#eab308" fill-opacity=".16" stroke="#eab308" stroke-width="2" stroke-opacity=".9"/>
+<text x="979.1" y="300.4" class="rn" text-anchor="middle" font-size="12">Yellow-light litho (ISO 5/6)</text>
+<rect x="1104.5" y="168.8" width="202.4" height="253.0" fill="#8b5cf6" fill-opacity=".16" stroke="#8b5cf6" stroke-width="2" stroke-opacity=".9"/>
+<text x="1205.7" y="325.7" class="rn" text-anchor="middle" font-size="12">Process bay (ISO 7)</text>
+<rect x="774.5" y="459.2" width="123.2" height="79.2" fill="#64748b" fill-opacity=".16" stroke="#64748b" stroke-width="2" stroke-opacity=".9"/>
+<text x="836.1" y="530.4" class="rn" text-anchor="middle" font-size="12">Buffer</text>
+<rect x="774.5" y="547.2" width="123.2" height="74.8" fill="#64748b" fill-opacity=".16" stroke="#64748b" stroke-width="2" stroke-opacity=".9"/>
+<text x="836.1" y="614.0" class="rn" text-anchor="middle" font-size="12">Gowning</text>
+<rect x="673.3" y="630.8" width="193.6" height="57.2" fill="#64748b" fill-opacity=".16" stroke="#64748b" stroke-width="2" stroke-opacity=".9"/>
+<text x="770.1" y="680.0" class="rn" text-anchor="middle" font-size="12">South corridor</text>
+<rect x="906.5" y="459.2" width="400.4" height="52.8" fill="#64748b" fill-opacity=".16" stroke="#64748b" stroke-width="2" stroke-opacity=".9"/>
+<text x="1106.7" y="504.0" class="rn" text-anchor="middle" font-size="12">Grey corridor / tool chase</text>
+<rect x="910.9" y="520.8" width="264.0" height="57.2" fill="#d97706" fill-opacity=".16" stroke="#d97706" stroke-width="2" stroke-opacity=".9"/>
+<text x="1042.9" y="570.0" class="rn" text-anchor="middle" font-size="12">Future equipment</text></g><g id="ghosts"></g><g id="devs"></g>
+ </svg>
+ <div class="legend"><span><i style="background:#f59e0b"></i>Photolitho</span><span><i style="background:#0ea5e9"></i>Metrology</span><span><i style="background:#8b5cf6"></i>Etch + deposition</span><span><i style="background:#0d9488"></i>Safety shower</span><span><i style="background:#16a34a"></i>New: not in today&rsquo;s room</span><span><i style="border:2px dashed #7a8292;background:none"></i>vacated spot</span></div>
+ <div id="cap"><h2 id="ct"></h2><p id="cs"></p></div>
+ <div id="ctl"><button class="btn" id="bp">&larr; Back</button><button class="btn" id="bn">Next &rarr;</button><button class="btn p" id="ba">&#9654; Play</button><button class="btn" id="b0">Reset</button></div>
+ <div id="bar"><i id="barf"></i></div>
+ <div class="foot"><span>Micro-fabrication CTP, ERB C1 First Floor, to C1 Void Level 00 &middot; device footprints are placeholders to verify with vendors</span><span>Not surveyed, not for construction</span></div>
+</div>
+<script>
+(function(){
+var D={"dev":[{"id":"d0","n":"Fume hood 1","to_n":"Fume hood","short":"Fume hood 1","col":"#f59e0b","phase":1,"frm":[66.6,199.6,39.6,66.0],"to":[1108.9,173.2,66.0,35.2],"merge":false,"ctr_to":[1141.9,190.8]},{"id":"d1","n":"Fume hood 2","to_n":"Fume hood","short":"Fume hood 2","col":"#f59e0b","phase":1,"frm":[66.6,270.0,39.6,66.0],"to":[1108.9,173.2,66.0,35.2],"merge":true,"ctr_to":[1141.9,190.8]},{"id":"d2","n":"Nanoscribe","to_n":"Nanoscribe","short":"Nanoscribe","col":"#f59e0b","phase":1,"frm":[139.2,168.8,61.6,44.0],"to":[1188.1,173.2,52.8,44.0],"merge":false,"ctr_to":[1214.5,195.2]},{"id":"d3","n":"Mask aligner","to_n":"Mask aligner (MA8)","short":"Mask aligner","col":"#f59e0b","phase":1,"frm":[209.6,168.8,66.0,48.4],"to":[968.1,173.2,61.6,57.2],"merge":false,"ctr_to":[998.9,201.8]},{"id":"d4","n":"Laser writer","to_n":"Laser writer (DWL66+)","short":"Laser writer","col":"#f59e0b","phase":1,"frm":[174.4,287.6,70.4,52.8],"to":[866.9,173.2,88.0,88.0],"merge":false,"ctr_to":[910.9,217.2]},{"id":"d5","n":"Surface profiler","to_n":"Surface profiler","short":"Profiler","col":"#0ea5e9","phase":2,"frm":[192.0,520.8,44.0,35.2],"to":[1192.5,248.0,35.2,35.2],"merge":false,"ctr_to":[1210.1,265.6]},{"id":"d6","n":"Optical microscope","to_n":"Optical microscope","short":"Opt. mic.","col":"#0ea5e9","phase":2,"frm":[244.8,525.2,39.6,35.2],"to":[1047.3,173.2,39.6,39.6],"merge":false,"ctr_to":[1067.1,193.0]},{"id":"d7","n":"Vision 300 RIE","to_n":"RIE","short":"RIE","col":"#8b5cf6","phase":3,"frm":[350.4,173.2,66.0,61.6],"to":[1227.7,362.4,35.2,52.8],"merge":false,"ctr_to":[1245.3,388.8]},{"id":"d8","n":"Kurt Lesker PVD75","to_n":"Lesker PVD75","short":"PVD75","col":"#8b5cf6","phase":3,"frm":[438.4,173.2,70.4,57.2],"to":[1104.5,362.4,61.6,52.8],"merge":false,"ctr_to":[1135.3,388.8]},{"id":"d9","n":"Wet bench","to_n":"Wet etch / lift-off","short":"Wet bench","col":"#8b5cf6","phase":3,"frm":[346.0,419.6,39.6,105.6],"to":[1042.9,384.4,48.4,35.2],"merge":false,"ctr_to":[1067.1,402.0]},{"id":"d10","n":"Plasma cleaner","to_n":"Plasma cleaner","short":"Plasma","col":"#8b5cf6","phase":3,"frm":[482.4,424.0,30.8,35.2],"to":[1157.3,248.0,26.4,26.4],"merge":false,"ctr_to":[1170.5,261.2]},{"id":"dsh","n":"Safety shower","to_n":"Shower SS1","short":"Shower","col":"#0d9488","phase":3,"frm":[473.6,507.6,44.0,44.0],"to":[1262.9,370.3,44.0,44.0],"merge":false,"safety":true,"ctr_to":[1284.9,392.3]}],"new":[{"id":"n0","n":"E-beam lithography","short":"E-beam","phase":4,"to":[712.9,204.0,105.6,114.4],"reserve":false},{"id":"n1","n":"Spin coat + bake","short":"Spin","phase":5,"to":[902.1,384.4,70.4,35.2],"reserve":false},{"id":"n2","n":"Develop bench","short":"Develop","phase":5,"to":[981.3,384.4,57.2,35.2],"reserve":false},{"id":"n3","n":"RTP","short":"RTP","phase":6,"to":[1108.9,248.0,39.6,35.2],"reserve":false},{"id":"n4","n":"Ellipsometer (reserve)","short":"Ellips.","phase":6,"to":[1236.5,248.0,26.4,26.4],"reserve":true},{"id":"n5","n":"PE-ALD","short":"PE-ALD","phase":6,"to":[1174.9,362.4,44.0,52.8],"reserve":false}],"phases":[{"t":"Today","s":"Micro-fabrication CTP, ERB C1 First Floor: 11 devices in five rooms","n":"Next: photolitho moves"},{"t":"Phase 1 · Photolitho moves","s":"Nanoscribe, mask aligner and laser writer go to the yellow-light zone and process bay; the two fume hoods merge into one hood"},{"t":"Phase 2 · Metrology moves","s":"Surface profiler and optical microscope leave the metrology room for the process bay and the yellow-light zone"},{"t":"Phase 3 · Etch + deposition moves","s":"RIE, PVD75, wet bench, plasma cleaner and the safety shower move into the process bay and wet-etch position"},{"t":"Phase 4 · New: e-beam lithography","s":"Not in today’s room: the e-beam tool appears in its own ISO 6 room"},{"t":"Phase 5 · New: litho support","s":"Not in today’s room: spin coat + bake and the develop bench join the yellow-light zone"},{"t":"Phase 6 · New: process-bay tools","s":"Not in today’s room: RTP, PE-ALD and a reserved ellipsometer footprint complete the process bay"}],"total_c1":16,"total_mf":11},SV='http://www.w3.org/2000/svg',deck=document.getElementById('deck'),devs=document.getElementById('devs'),gh=document.getElementById('ghosts');
+var phase=0,playing=false,timer=0,NP=D.phases.length-1;
+function el(n,a,p){var e=document.createElementNS(SV,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function fit(){var k=Math.min(innerWidth/1600,innerHeight/900);deck.style.transform='translate(-50%,-50%) scale('+k+')'}
+// objects: moving devices (start at 'frm') and new devices (start invisible at 'to')
+var O=[];
+D.dev.forEach(function(d){var g=el('g',{},devs),r=el('rect',{rx:2,'stroke-width':1.8},g),t=el('text',{class:'dl','text-anchor':'middle','font-size':10},g);t.textContent=d.short;
+ var gr=el('rect',{x:d.frm[0],y:d.frm[1],width:d.frm[2],height:d.frm[3],fill:'none',stroke:d.col,'stroke-width':1.3,'stroke-dasharray':'4 3',rx:2,class:'gh'},gh);
+ var o={d:d,g:g,r:r,t:t,gh:gr,cur:{x:d.frm[0],y:d.frm[1],w:d.frm[2],h:d.frm[3],op:1},kind:'move',raf:0};r.setAttribute('fill',d.col);r.setAttribute('stroke',d.col);r.setAttribute('fill-opacity',.3);O.push(o)});
+D.new.forEach(function(d){var g=el('g',{},devs),r=el('rect',{rx:2,'stroke-width':2},g),t=el('text',{class:'dl','text-anchor':'middle','font-size':10},g);t.textContent=d.short;
+ var o={d:d,g:g,r:r,t:t,cur:{x:d.to[0],y:d.to[1],w:d.to[2],h:d.to[3],op:0},kind:'new',raf:0};r.setAttribute('fill','#16a34a');r.setAttribute('stroke','#16a34a');r.setAttribute('fill-opacity',.3);if(d.reserve)r.setAttribute('stroke-dasharray','4 3');O.push(o)});
+function paint(o){var c=o.cur;o.r.setAttribute('x',c.x);o.r.setAttribute('y',c.y);o.r.setAttribute('width',c.w);o.r.setAttribute('height',c.h);
+ o.t.setAttribute('x',c.x+c.w/2);o.t.setAttribute('y',c.y+c.h/2+3.5);o.g.setAttribute('opacity',c.op);o.t.style.display=c.w<26?'none':''}
+function goal(o,p){var d=o.d;if(o.kind==='move'){if(p>=d.phase)return {x:d.to[0],y:d.to[1],w:d.to[2],h:d.to[3],op:d.merge?0:1};return {x:d.frm[0],y:d.frm[1],w:d.frm[2],h:d.frm[3],op:1}}
+ return {x:d.to[0],y:d.to[1],w:d.to[2],h:d.to[3],op:p>=d.phase?1:0}}
+function ease(u){return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2}
+function tween(o,g,delay,ms,instant){cancelAnimationFrame(o.raf);var f={x:o.cur.x,y:o.cur.y,w:o.cur.w,h:o.cur.h,op:o.cur.op};
+ if(instant){o.cur=g;paint(o);return}var t0=performance.now()+delay;
+ (function step(t){var u=Math.max(0,Math.min(1,(t-t0)/ms));var e=ease(u);o.cur={x:f.x+(g.x-f.x)*e,y:f.y+(g.y-f.y)*e,w:f.w+(g.w-f.w)*e,h:f.h+(g.h-f.h)*e,op:f.op+(g.op-f.op)*e};paint(o);if(u<1)o.raf=requestAnimationFrame(step)})(performance.now())}
+function ghosts(p){O.forEach(function(o){if(o.kind==='move')o.gh.classList.toggle('on',p>=o.d.phase)})}
+function show(p,instant){phase=Math.max(0,Math.min(NP,p));var back=false,idx={};
+ O.forEach(function(o){var ph=o.d.phase,k=idx[ph]=(idx[ph]||0);idx[ph]++;var g=goal(o,phase),delay=(ph===phase?k*260:0);tween(o,g,delay,o.kind==='new'?900:1100,instant)});
+ ghosts(phase);O.forEach(function(o){if(o.d.stay){var gr=phase>=o.d.stay;o.r.setAttribute('fill',gr?'#94a3b8':o.d.col);o.r.setAttribute('stroke',gr?'#64748b':o.d.col);o.r.setAttribute('stroke-dasharray',gr?'5 3':'')}});var ph=D.phases[phase];document.getElementById('ct').textContent=ph.t;document.getElementById('cs').textContent=ph.s;
+ var movedL=D.dev.filter(function(d){return !d.safety&&phase>=d.phase}),moved=movedL.length,merged=movedL.filter(function(d){return d.merge}).length,left=D.total_mf-moved,newn=D.new.filter(function(d){return phase>=d.phase}).length;
+ document.getElementById('c1').textContent='Today’s room: '+left+' of '+D.total_mf+' devices left';document.getElementById('c2').textContent='C1 Void: '+(moved-merged+newn)+' of '+D.total_c1+' positions filled';
+ document.getElementById('barf').style.width=(phase/NP*100)+'%';history.replaceState(null,'','#'+phase)}
+function stopPlay(){playing=false;clearTimeout(timer);document.getElementById('ba').innerHTML='&#9654; Play'}
+function tick(){if(!playing)return;if(phase>=NP){stopPlay();return}show(phase+1);timer=setTimeout(tick,3600)}
+document.getElementById('bn').onclick=function(){stopPlay();show(phase+1)};document.getElementById('bp').onclick=function(){stopPlay();show(phase-1)};
+document.getElementById('b0').onclick=function(){stopPlay();show(0)};
+document.getElementById('ba').onclick=function(){if(playing){stopPlay();return}if(phase>=NP)show(0);playing=true;this.innerHTML='&#10074;&#10074; Pause';timer=setTimeout(tick,phase===0?1200:600)};
+addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();stopPlay();show(phase+1)}else if(e.key==='ArrowLeft'){stopPlay();show(phase-1)}else if(e.key==='Home')show(0);else if(e.key==='End')show(NP)});
+addEventListener('resize',fit);fit();O.forEach(paint);var h=parseInt((location.hash||'#0').slice(1),10);show(isNaN(h)?0:h,true);
+window.TR={show:show,play:function(){document.getElementById('ba').click()}};
+})();
+</script></body></html>

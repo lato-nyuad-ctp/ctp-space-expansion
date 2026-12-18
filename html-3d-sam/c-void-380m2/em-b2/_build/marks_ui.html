@@ -1,0 +1,11 @@
+<h2>Mark furniture / devices</h2>
+<div class="row"><button class="btn" id="mmode" aria-pressed="false">Mark mode: off</button></div>
+<div class="row"><select id="mtype" class="btn"><option>Desk</option><option>Monitor</option><option>Chair</option><option>Bench</option><option selected>Device</option><option>Cabinet</option><option>Door</option><option>Other</option></select>
+<input id="mname" class="btn" style="width:100%" placeholder="Name (optional)"></div>
+<div class="row"><label style="margin:0">W (m) <input id="mw" class="btn" type="number" step="0.05" min="0.05" style="width:64px" value="1.5"></label>
+<label style="margin:0">D (m) <input id="md" class="btn" type="number" step="0.05" min="0.05" style="width:64px" value="1.5"></label>
+<label style="margin:0">H (m) <input id="mh" class="btn" type="number" step="0.05" min="0.05" style="width:64px" value="1.5"></label></div>
+<p>Turn Mark mode on, then click the plan to drop the item (the click is its centre, snapped to 5 cm). Use Move to re-place an item, Turn to swap width and depth, x to delete. Pan and zoom still work when you drag.</p>
+<div id="mlist"></div>
+<div class="row"><button class="btn" id="mcopy">Copy marks (JSON)</button><button class="btn" id="mdown">Download marks.json</button><button class="btn" id="mclear">Clear all</button></div>
+<textarea id="mout" readonly style="width:100%;height:90px;font:11px/1.3 Consolas,monospace;border:1px solid #d4d8df;border-radius:8px;padding:6px" placeholder="Marks appear here as JSON"></textarea>

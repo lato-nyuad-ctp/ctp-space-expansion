@@ -1,0 +1,7 @@
+﻿# source drawings (architect / campus sheets) are not published
+/*.pdf
+# scratch and derived binaries
+*.pkl
+__pycache__/
+**/_build/defaults.py
+*.zip

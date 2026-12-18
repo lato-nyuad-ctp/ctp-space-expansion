@@ -1,0 +1,118 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EM Mat & Microscopy: transition to C1 Void, Level 00</title>
+<style>
+:root{--ink:#161a22;--ink2:#4b5363;--line:#e3e6eb;--accent:#57068c;--soft:#f1e8fa}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;font:14px/1.5 "Segoe UI",Inter,system-ui,sans-serif;color:var(--ink);background:#f5f6f8}
+#deck{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:50% 50%;background:#fff;overflow:hidden;box-shadow:0 8px 30px rgba(16,24,40,.12)}
+.band{z-index:5;position:absolute;left:0;right:0;top:0;height:80px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:0 28px}
+.band b{font-size:30px}.band small{display:block;color:#7a8292;font-size:17px;font-weight:400}.band .sp{flex:1}
+.band .cnt{text-align:right;font-size:20px;font-weight:600;color:var(--ink2);line-height:1.3}
+.band a.btn{font-size:17px;padding:9px 16px;text-decoration:none}
+.btn{border:1px solid #d4d8df;background:#fff;border-radius:8px;padding:10px 18px;font:600 17px "Segoe UI",sans-serif;color:var(--ink2);cursor:pointer;white-space:nowrap}.btn:hover{background:var(--soft)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:#fff}
+.rn{fill:#334155;font-weight:700;font-family:inherit}.dl{fill:#1e293b;font-weight:700;font-family:inherit;paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}
+.wl{stroke:#334155;stroke-linecap:square}
+.panel{position:absolute;top:92px;color:#7a8292;font-size:17px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+#cap{position:absolute;left:28px;right:28px;bottom:66px;height:140px}
+#cap h2{margin:0 0 4px;font-size:32px;color:var(--accent)}#cap p{margin:0;font-size:21px;color:var(--ink2);max-width:1100px;line-height:1.35}
+#ctl{position:absolute;right:28px;bottom:70px;display:flex;gap:8px}
+#bar{position:absolute;left:28px;right:28px;bottom:46px;height:6px;background:#e3e6eb;border-radius:4px}#bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:4px;transition:width .5s}
+.gh{opacity:0;transition:opacity .5s}.gh.on{opacity:.8}
+.legend{position:absolute;left:28px;top:806px;display:flex;gap:22px;font-size:16px;color:var(--ink2)}.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:7px;vertical-align:-2px}
+.foot{position:absolute;left:28px;right:28px;bottom:14px;display:flex;justify-content:space-between;font-size:14px;color:#7a8292}
+</style></head><body>
+<div id="deck">
+ <div class="band"><a class="btn" href="../index.html">&larr; Main page</a><div><b>EM Mat &amp; Microscopy &rarr; C1 Void &middot; Level 00</b><small>Transition, instrument by instrument &middot; schematic, same scale for both plans</small></div><span class="sp"></span><div class="cnt"><span id="c1"></span><br><span id="c2"></span></div></div>
+ <div class="panel" style="left:50px">TODAY &middot; ERB C1 B2 &middot; RM 201 + RM 202 &middot; 151.2 m&sup2;</div>
+ <div class="panel" style="left:843px">C1 VOID &middot; Level 00 &middot; SEM + TEM suites &middot; 74.7 m&sup2; of instrument rooms</div>
+ <svg id="map" style="position:absolute;left:0;top:0" width="1600" height="737" viewBox="0 0 1600 737">
+  <g id="plans"><polygon points="166.6,160.0 413.0,160.0 413.0,629.9 50.0,629.9 50.0,344.8 166.6,344.8" fill="#38bdf8" fill-opacity=".2"/>
+<text x="142.4" y="424.0" class="rn" text-anchor="middle" font-size="12">RM 201</text><text x="142.4" y="438.0" class="rn" text-anchor="middle" font-size="11" opacity=".8">Analytical &amp; EM Lab</text>
+<polygon points="417.4,160.0 723.2,160.0 723.2,629.9 417.4,629.9" fill="#a78bfa" fill-opacity=".2"/>
+<text x="578.0" y="261.2" class="rn" text-anchor="middle" font-size="12">RM 202</text><text x="578.0" y="275.2" class="rn" text-anchor="middle" font-size="11" opacity=".8">Analytical &amp; Materials Lab</text>
+<line x1="163.3" y1="160.0" x2="226.0" y2="160.0" class="wl" stroke-width="6.6"/>
+<line x1="270.0" y1="160.0" x2="420.7" y2="160.0" class="wl" stroke-width="6.6"/>
+<line x1="414.1" y1="160.0" x2="600.0" y2="160.0" class="wl" stroke-width="6.6"/>
+<line x1="652.8" y1="160.0" x2="726.5" y2="160.0" class="wl" stroke-width="6.6"/>
+<line x1="46.7" y1="629.9" x2="726.5" y2="629.9" class="wl" stroke-width="6.6"/>
+<line x1="50.0" y1="344.8" x2="50.0" y2="629.9" class="wl" stroke-width="6.6"/>
+<line x1="166.6" y1="160.0" x2="166.6" y2="344.8" class="wl" stroke-width="6.6"/>
+<line x1="46.7" y1="344.8" x2="169.9" y2="344.8" class="wl" stroke-width="6.6"/>
+<line x1="723.2" y1="160.0" x2="723.2" y2="629.9" class="wl" stroke-width="6.6"/>
+<line x1="417.4" y1="160.0" x2="417.4" y2="629.9" class="wl" stroke-width="6.6"/>
+<line x1="273.3" y1="422.7" x2="285.4" y2="422.7" class="wl" stroke-width="6.6"/>
+<line x1="325.0" y1="422.7" x2="420.7" y2="422.7" class="wl" stroke-width="6.6"/>
+<line x1="276.6" y1="422.7" x2="276.6" y2="629.9" class="wl" stroke-width="6.6"/>
+<line x1="226.0" y1="160.0" x2="270.0" y2="160.0" stroke="#16a34a" stroke-width="3"/>
+<line x1="285.4" y1="422.7" x2="325.0" y2="422.7" stroke="#16a34a" stroke-width="3"/>
+<line x1="600.0" y1="160.0" x2="652.8" y2="160.0" stroke="#16a34a" stroke-width="3"/>
+<rect x="53.3" y="348.1" width="26.4" height="79.2" fill="#94a3b8" fill-opacity=".22" stroke="#94a3b8" stroke-width="1"/>
+<rect x="331.6" y="364.6" width="79.2" height="26.4" fill="#94a3b8" fill-opacity=".22" stroke="#94a3b8" stroke-width="1"/>
+<rect x="169.9" y="321.7" width="66.0" height="26.4" fill="#94a3b8" fill-opacity=".22" stroke="#94a3b8" stroke-width="1"/>
+<rect x="360.2" y="393.2" width="22.0" height="22.0" fill="#94a3b8" fill-opacity=".22" stroke="#94a3b8" stroke-width="1"/>
+<rect x="238.1" y="422.7" width="35.2" height="190.5" fill="#94a3b8" fill-opacity=".22" stroke="#94a3b8" stroke-width="1"/>
+<rect x="574.6" y="448.3" width="51.9" height="65.2" fill="#94a3b8" fill-opacity=".22" stroke="#94a3b8" stroke-width="1"/> <rect x="926.8" y="221.6" width="52.8" height="191.4" fill="#64748b" fill-opacity=".14" stroke="#64748b" stroke-width="2" stroke-opacity=".9"/>
+<rect x="979.6" y="168.8" width="432.1" height="52.8" fill="#64748b" fill-opacity=".14" stroke="#64748b" stroke-width="2" stroke-opacity=".9"/>
+<text x="1195.6" y="213.6" class="rn" text-anchor="middle" font-size="12">SEM service corridor</text>
+<rect x="988.4" y="230.4" width="135.1" height="116.6" fill="#0ea5e9" fill-opacity=".14" stroke="#0ea5e9" stroke-width="2" stroke-opacity=".9"/>
+<text x="1055.9" y="339.0" class="rn" text-anchor="middle" font-size="12">SCIOS 1 room</text>
+<rect x="1132.3" y="230.4" width="135.1" height="116.6" fill="#0ea5e9" fill-opacity=".14" stroke="#0ea5e9" stroke-width="2" stroke-opacity=".9"/>
+<text x="1199.8" y="339.0" class="rn" text-anchor="middle" font-size="12">SCIOS 3 room</text>
+<rect x="1276.2" y="230.4" width="135.1" height="116.6" fill="#0ea5e9" fill-opacity=".14" stroke="#0ea5e9" stroke-width="2" stroke-opacity=".9"/>
+<text x="1343.7" y="339.0" class="rn" text-anchor="middle" font-size="12">APREO room</text>
+<rect x="979.6" y="355.8" width="432.1" height="57.2" fill="#64748b" fill-opacity=".14" stroke="#64748b" stroke-width="2" stroke-opacity=".9"/>
+<text x="1195.6" y="405.0" class="rn" text-anchor="middle" font-size="12">Operator corridor</text>
+<rect x="852.0" y="463.6" width="206.8" height="167.2" fill="#f43f5e" fill-opacity=".14" stroke="#f43f5e" stroke-width="2" stroke-opacity=".9"/>
+<text x="955.4" y="622.8" class="rn" text-anchor="middle" font-size="12">KRIOS room</text>
+<rect x="1067.6" y="443.8" width="171.6" height="187.0" fill="#f43f5e" fill-opacity=".14" stroke="#f43f5e" stroke-width="2" stroke-opacity=".9"/>
+<text x="1153.4" y="622.8" class="rn" text-anchor="middle" font-size="12">SPECTRA ULTRA room</text>
+<rect x="1248.0" y="443.8" width="163.7" height="187.0" fill="#f43f5e" fill-opacity=".14" stroke="#f43f5e" stroke-width="2" stroke-opacity=".9"/>
+<text x="1329.8" y="622.8" class="rn" text-anchor="middle" font-size="12">TALOS room</text>
+<rect x="852.0" y="639.6" width="559.7" height="44.0" fill="#64748b" fill-opacity=".14" stroke="#64748b" stroke-width="2" stroke-opacity=".9"/>
+<text x="1131.8" y="675.6" class="rn" text-anchor="middle" font-size="12">TEM service corridor</text></g><g id="ghosts"></g><g id="devs"></g>
+ </svg>
+ <div class="legend"><span><i style="background:#0ea5e9"></i>SEM</span><span><i style="background:#f43f5e"></i>TEM</span><span><i style="background:#16a34a"></i>New: not in today&rsquo;s rooms</span><span><i style="background:#94a3b8"></i>Stays behind (no place in C1 Void yet)</span><span><i style="border:2px dashed #7a8292;background:none"></i>vacated spot</span></div>
+ <div id="cap"><h2 id="ct"></h2><p id="cs"></p></div>
+ <div id="ctl"><button class="btn" id="bp">&larr; Back</button><button class="btn" id="bn">Next &rarr;</button><button class="btn p" id="ba">&#9654; Play</button><button class="btn" id="b0">Reset</button></div>
+ <div id="bar"><i id="barf"></i></div>
+ <div class="foot"><span>EM Mat &amp; Microscopy, ERB C1 B2, to C1 Void Level 00 &middot; furniture (grey) is not part of the move &middot; positions are placeholders</span><span>Not surveyed, not for construction</span></div>
+</div>
+<script>
+(function(){
+var D={"dev":[{"id":"d0","n":"Scios","to_n":"SCIOS 1","short":"Scios","col":"#0ea5e9","phase":1,"frm":[291.3,170.2,99.9,131.2],"to":[1010.4,261.2,91.1,48.4],"merge":false},{"id":"d1","n":"Quanta","to_n":"SCIOS 3","short":"Quanta","col":"#0ea5e9","phase":1,"frm":[427.3,304.2,130.7,86.4],"to":[1154.3,261.2,91.1,48.4],"merge":false},{"id":"d2","n":"Apreo","to_n":"APREO","short":"Apreo","col":"#0ea5e9","phase":1,"frm":[427.7,399.7,104.5,131.2],"to":[1298.2,261.2,91.1,48.4],"merge":false},{"id":"d3","n":"TEM Talos","to_n":"TALOS","short":"Talos","col":"#f43f5e","phase":2,"frm":[75.3,473.5,132.0,132.0],"to":[1285.8,513.1,88.0,83.6],"merge":false},{"id":"s0","n":"Raman","to_n":"","short":"Raman","col":"#8b5cf6","phase":99,"frm":[428.3,537.7,148.4,86.3],"to":[428.3,537.7,148.4,86.3],"merge":false,"stay":4},{"id":"s1","n":"AFM","to_n":"","short":"AFM","col":"#8b5cf6","phase":99,"frm":[429.5,186.9,51.9,105.1],"to":[429.5,186.9,51.9,105.1],"merge":false,"stay":4},{"id":"s2","n":"NanoIndent","to_n":"","short":"NanoInd.","col":"#8b5cf6","phase":99,"frm":[496.6,165.1,65.4,43.2],"to":[496.6,165.1,65.4,43.2],"merge":false,"stay":4},{"id":"s3","n":"Ellipsometer","to_n":"","short":"Ellips.","col":"#8b5cf6","phase":99,"frm":[688.3,453.4,16.8,48.7],"to":[688.3,453.4,16.8,48.7],"merge":false,"stay":4},{"id":"s4","n":"CPD / ACE600 / Coater / SamplePrep bench","to_n":"","short":"Prep bench","col":"#8b5cf6","phase":99,"frm":[664.5,193.8,51.5,197.8],"to":[664.5,193.8,51.5,197.8],"merge":false,"stay":4},{"id":"s5","n":"MScope","to_n":"","short":"MScope","col":"#8b5cf6","phase":99,"frm":[580.7,576.2,85.8,49.5],"to":[580.7,576.2,85.8,49.5],"merge":false,"stay":4},{"id":"s6","n":"VScope","to_n":"","short":"VScope","col":"#8b5cf6","phase":99,"frm":[679.5,556.0,43.4,65.6],"to":[679.5,556.0,43.4,65.6],"merge":false,"stay":4}],"new":[{"id":"n0","n":"KRIOS","short":"KRIOS","phase":3,"to":[893.8,512.0,123.2,105.6],"reserve":false},{"id":"n1","n":"SPECTRA ULTRA","short":"SPECTRA","phase":3,"to":[1100.6,506.5,105.6,96.8],"reserve":false}],"phases":[{"t":"Today","s":"EM Mat & Microscopy, ERB C1 B2: RM 201 Analytical & EM Lab and RM 202 Analytical & Materials Lab, 11 instruments"},{"t":"Phase 1 · SEMs move","s":"Scios, Quanta and Apreo go to the three SEM rooms of the C1 Void suite (Scios 1, Scios 3, Apreo); the Quanta takes the Scios 3 position"},{"t":"Phase 2 · TEM Talos moves","s":"The Talos block moves to its own TEM room in C1 Void"},{"t":"Phase 3 · New: KRIOS and SPECTRA ULTRA","s":"Not in today’s rooms: two more TEM rooms, for the KRIOS and the SPECTRA ULTRA"},{"t":"Phase 4 · Stays behind","s":"Raman, AFM, NanoIndent, ellipsometer, prep bench and scopes have no place in C1 Void yet, so they stay in RM 202"}],"total_c1":6,"total_mf":11},SV='http://www.w3.org/2000/svg',deck=document.getElementById('deck'),devs=document.getElementById('devs'),gh=document.getElementById('ghosts');
+var phase=0,playing=false,timer=0,NP=D.phases.length-1;
+function el(n,a,p){var e=document.createElementNS(SV,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function fit(){var k=Math.min(innerWidth/1600,innerHeight/900);deck.style.transform='translate(-50%,-50%) scale('+k+')'}
+// objects: moving devices (start at 'frm') and new devices (start invisible at 'to')
+var O=[];
+D.dev.forEach(function(d){var g=el('g',{},devs),r=el('rect',{rx:2,'stroke-width':1.8},g),t=el('text',{class:'dl','text-anchor':'middle','font-size':10},g);t.textContent=d.short;
+ var gr=el('rect',{x:d.frm[0],y:d.frm[1],width:d.frm[2],height:d.frm[3],fill:'none',stroke:d.col,'stroke-width':1.3,'stroke-dasharray':'4 3',rx:2,class:'gh'},gh);
+ var o={d:d,g:g,r:r,t:t,gh:gr,cur:{x:d.frm[0],y:d.frm[1],w:d.frm[2],h:d.frm[3],op:1},kind:'move',raf:0};r.setAttribute('fill',d.col);r.setAttribute('stroke',d.col);r.setAttribute('fill-opacity',.3);O.push(o)});
+D.new.forEach(function(d){var g=el('g',{},devs),r=el('rect',{rx:2,'stroke-width':2},g),t=el('text',{class:'dl','text-anchor':'middle','font-size':10},g);t.textContent=d.short;
+ var o={d:d,g:g,r:r,t:t,cur:{x:d.to[0],y:d.to[1],w:d.to[2],h:d.to[3],op:0},kind:'new',raf:0};r.setAttribute('fill','#16a34a');r.setAttribute('stroke','#16a34a');r.setAttribute('fill-opacity',.3);if(d.reserve)r.setAttribute('stroke-dasharray','4 3');O.push(o)});
+function paint(o){var c=o.cur;o.r.setAttribute('x',c.x);o.r.setAttribute('y',c.y);o.r.setAttribute('width',c.w);o.r.setAttribute('height',c.h);
+ o.t.setAttribute('x',c.x+c.w/2);o.t.setAttribute('y',c.y+c.h/2+3.5);o.g.setAttribute('opacity',c.op);o.t.style.display=c.w<26?'none':''}
+function goal(o,p){var d=o.d;if(o.kind==='move'){if(p>=d.phase)return {x:d.to[0],y:d.to[1],w:d.to[2],h:d.to[3],op:d.merge?0:1};return {x:d.frm[0],y:d.frm[1],w:d.frm[2],h:d.frm[3],op:1}}
+ return {x:d.to[0],y:d.to[1],w:d.to[2],h:d.to[3],op:p>=d.phase?1:0}}
+function ease(u){return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2}
+function tween(o,g,delay,ms,instant){cancelAnimationFrame(o.raf);var f={x:o.cur.x,y:o.cur.y,w:o.cur.w,h:o.cur.h,op:o.cur.op};
+ if(instant){o.cur=g;paint(o);return}var t0=performance.now()+delay;
+ (function step(t){var u=Math.max(0,Math.min(1,(t-t0)/ms));var e=ease(u);o.cur={x:f.x+(g.x-f.x)*e,y:f.y+(g.y-f.y)*e,w:f.w+(g.w-f.w)*e,h:f.h+(g.h-f.h)*e,op:f.op+(g.op-f.op)*e};paint(o);if(u<1)o.raf=requestAnimationFrame(step)})(performance.now())}
+function ghosts(p){O.forEach(function(o){if(o.kind==='move')o.gh.classList.toggle('on',p>=o.d.phase)})}
+function show(p,instant){phase=Math.max(0,Math.min(NP,p));var back=false,idx={};
+ O.forEach(function(o){var ph=o.d.phase,k=idx[ph]=(idx[ph]||0);idx[ph]++;var g=goal(o,phase),delay=(ph===phase?k*260:0);tween(o,g,delay,o.kind==='new'?900:1100,instant)});
+ ghosts(phase);O.forEach(function(o){if(o.d.stay){var gr=phase>=o.d.stay;o.r.setAttribute('fill',gr?'#94a3b8':o.d.col);o.r.setAttribute('stroke',gr?'#64748b':o.d.col);o.r.setAttribute('stroke-dasharray',gr?'5 3':'')}});var ph=D.phases[phase];document.getElementById('ct').textContent=ph.t;document.getElementById('cs').textContent=ph.s;
+ var movedL=D.dev.filter(function(d){return !d.safety&&phase>=d.phase}),moved=movedL.length,merged=movedL.filter(function(d){return d.merge}).length,left=D.total_mf-moved,newn=D.new.filter(function(d){return phase>=d.phase}).length;
+ document.getElementById('c1').textContent='Today’s room: '+left+' of '+D.total_mf+' devices left';document.getElementById('c2').textContent='C1 Void: '+(moved-merged+newn)+' of '+D.total_c1+' positions filled';
+ document.getElementById('barf').style.width=(phase/NP*100)+'%';history.replaceState(null,'','#'+phase)}
+function stopPlay(){playing=false;clearTimeout(timer);document.getElementById('ba').innerHTML='&#9654; Play'}
+function tick(){if(!playing)return;if(phase>=NP){stopPlay();return}show(phase+1);timer=setTimeout(tick,3600)}
+document.getElementById('bn').onclick=function(){stopPlay();show(phase+1)};document.getElementById('bp').onclick=function(){stopPlay();show(phase-1)};
+document.getElementById('b0').onclick=function(){stopPlay();show(0)};
+document.getElementById('ba').onclick=function(){if(playing){stopPlay();return}if(phase>=NP)show(0);playing=true;this.innerHTML='&#10074;&#10074; Pause';timer=setTimeout(tick,phase===0?1200:600)};
+addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();stopPlay();show(phase+1)}else if(e.key==='ArrowLeft'){stopPlay();show(phase-1)}else if(e.key==='Home')show(0);else if(e.key==='End')show(NP)});
+addEventListener('resize',fit);fit();O.forEach(paint);var h=parseInt((location.hash||'#0').slice(1),10);show(isNaN(h)?0:h,true);
+window.TR={show:show,play:function(){document.getElementById('ba').click()}};
+})();
+</script></body></html>

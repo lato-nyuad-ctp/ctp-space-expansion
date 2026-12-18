@@ -1,0 +1,75 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>/*PAGE_TITLE*/</title>
+<style>
+:root{--ink:#161a22;--ink2:#4b5363;--line:#e3e6eb;--accent:#57068c;--soft:#f1e8fa}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;font:14px/1.5 "Segoe UI",Inter,system-ui,sans-serif;color:var(--ink);background:#f5f6f8}
+#deck{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:50% 50%;background:#fff;overflow:hidden;box-shadow:0 8px 30px rgba(16,24,40,.12)}
+.band{z-index:5;position:absolute;left:0;right:0;top:0;height:80px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:0 28px}
+.band b{font-size:30px}.band small{display:block;color:#7a8292;font-size:17px;font-weight:400}.band .sp{flex:1}
+.band .cnt{text-align:right;font-size:20px;font-weight:600;color:var(--ink2);line-height:1.3}
+.band a.btn{font-size:17px;padding:9px 16px;text-decoration:none}
+.btn{border:1px solid #d4d8df;background:#fff;border-radius:8px;padding:10px 18px;font:600 17px "Segoe UI",sans-serif;color:var(--ink2);cursor:pointer;white-space:nowrap}.btn:hover{background:var(--soft)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:#fff}
+.rn{fill:#334155;font-weight:700;font-family:inherit}.dl{fill:#1e293b;font-weight:700;font-family:inherit;paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}
+.wl{stroke:#334155;stroke-linecap:square}
+.panel{position:absolute;top:92px;color:#7a8292;font-size:17px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+#cap{position:absolute;left:28px;right:28px;bottom:66px;height:140px}
+#cap h2{margin:0 0 4px;font-size:32px;color:var(--accent)}#cap p{margin:0;font-size:21px;color:var(--ink2);max-width:1100px;line-height:1.35}
+#ctl{position:absolute;right:28px;bottom:70px;display:flex;gap:8px}
+#bar{position:absolute;left:28px;right:28px;bottom:46px;height:6px;background:#e3e6eb;border-radius:4px}#bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:4px;transition:width .5s}
+.gh{opacity:0;transition:opacity .5s}.gh.on{opacity:.8}
+.legend{position:absolute;left:28px;top:806px;display:flex;gap:22px;font-size:16px;color:var(--ink2)}.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:7px;vertical-align:-2px}
+.foot{position:absolute;left:28px;right:28px;bottom:14px;display:flex;justify-content:space-between;font-size:14px;color:#7a8292}
+</style></head><body>
+<div id="deck">
+ <div class="band"><a class="btn" href="../index.html">&larr; Main page</a><div><b>/*HDR_B*/</b><small>/*HDR_S*/</small></div><span class="sp"></span><div class="cnt"><span id="c1"></span><br><span id="c2"></span></div></div>
+ <div class="panel" style="left:/*L0X*/px">/*LEFT_T*/</div>
+ <div class="panel" style="left:/*R0X*/px">/*RIGHT_T*/</div>
+ <svg id="map" style="position:absolute;left:0;top:0" width="1600" height="/*SVG_H*/" viewBox="0 0 1600 /*SVG_H*/">
+  <g id="plans">/*PLAN_MF*/ /*PLAN_C1*/</g><g id="ghosts"></g><g id="devs"></g>
+ </svg>
+ <div class="legend">/*LEGEND*/</div>
+ <div id="cap"><h2 id="ct"></h2><p id="cs"></p></div>
+ <div id="ctl"><button class="btn" id="bp">&larr; Back</button><button class="btn" id="bn">Next &rarr;</button><button class="btn p" id="ba">&#9654; Play</button><button class="btn" id="b0">Reset</button></div>
+ <div id="bar"><i id="barf"></i></div>
+ <div class="foot"><span>/*FOOT_L*/</span><span>Not surveyed, not for construction</span></div>
+</div>
+<script>
+(function(){
+var D=/*DATA*/,SV='http://www.w3.org/2000/svg',deck=document.getElementById('deck'),devs=document.getElementById('devs'),gh=document.getElementById('ghosts');
+var phase=0,playing=false,timer=0,NP=D.phases.length-1;
+function el(n,a,p){var e=document.createElementNS(SV,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function fit(){var k=Math.min(innerWidth/1600,innerHeight/900);deck.style.transform='translate(-50%,-50%) scale('+k+')'}
+// objects: moving devices (start at 'frm') and new devices (start invisible at 'to')
+var O=[];
+D.dev.forEach(function(d){var g=el('g',{},devs),r=el('rect',{rx:2,'stroke-width':1.8},g),t=el('text',{class:'dl','text-anchor':'middle','font-size':10},g);t.textContent=d.short;
+ var gr=el('rect',{x:d.frm[0],y:d.frm[1],width:d.frm[2],height:d.frm[3],fill:'none',stroke:d.col,'stroke-width':1.3,'stroke-dasharray':'4 3',rx:2,class:'gh'},gh);
+ var o={d:d,g:g,r:r,t:t,gh:gr,cur:{x:d.frm[0],y:d.frm[1],w:d.frm[2],h:d.frm[3],op:1},kind:'move',raf:0};r.setAttribute('fill',d.col);r.setAttribute('stroke',d.col);r.setAttribute('fill-opacity',.3);O.push(o)});
+D.new.forEach(function(d){var g=el('g',{},devs),r=el('rect',{rx:2,'stroke-width':2},g),t=el('text',{class:'dl','text-anchor':'middle','font-size':10},g);t.textContent=d.short;
+ var o={d:d,g:g,r:r,t:t,cur:{x:d.to[0],y:d.to[1],w:d.to[2],h:d.to[3],op:0},kind:'new',raf:0};r.setAttribute('fill','#16a34a');r.setAttribute('stroke','#16a34a');r.setAttribute('fill-opacity',.3);if(d.reserve)r.setAttribute('stroke-dasharray','4 3');O.push(o)});
+function paint(o){var c=o.cur;o.r.setAttribute('x',c.x);o.r.setAttribute('y',c.y);o.r.setAttribute('width',c.w);o.r.setAttribute('height',c.h);
+ o.t.setAttribute('x',c.x+c.w/2);o.t.setAttribute('y',c.y+c.h/2+3.5);o.g.setAttribute('opacity',c.op);o.t.style.display=c.w<26?'none':''}
+function goal(o,p){var d=o.d;if(o.kind==='move'){if(p>=d.phase)return {x:d.to[0],y:d.to[1],w:d.to[2],h:d.to[3],op:d.merge?0:1};return {x:d.frm[0],y:d.frm[1],w:d.frm[2],h:d.frm[3],op:1}}
+ return {x:d.to[0],y:d.to[1],w:d.to[2],h:d.to[3],op:p>=d.phase?1:0}}
+function ease(u){return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2}
+function tween(o,g,delay,ms,instant){cancelAnimationFrame(o.raf);var f={x:o.cur.x,y:o.cur.y,w:o.cur.w,h:o.cur.h,op:o.cur.op};
+ if(instant){o.cur=g;paint(o);return}var t0=performance.now()+delay;
+ (function step(t){var u=Math.max(0,Math.min(1,(t-t0)/ms));var e=ease(u);o.cur={x:f.x+(g.x-f.x)*e,y:f.y+(g.y-f.y)*e,w:f.w+(g.w-f.w)*e,h:f.h+(g.h-f.h)*e,op:f.op+(g.op-f.op)*e};paint(o);if(u<1)o.raf=requestAnimationFrame(step)})(performance.now())}
+function ghosts(p){O.forEach(function(o){if(o.kind==='move')o.gh.classList.toggle('on',p>=o.d.phase)})}
+function show(p,instant){phase=Math.max(0,Math.min(NP,p));var back=false,idx={};
+ O.forEach(function(o){var ph=o.d.phase,k=idx[ph]=(idx[ph]||0);idx[ph]++;var g=goal(o,phase),delay=(ph===phase?k*260:0);tween(o,g,delay,o.kind==='new'?900:1100,instant)});
+ ghosts(phase);O.forEach(function(o){if(o.d.stay){var gr=phase>=o.d.stay;o.r.setAttribute('fill',gr?'#94a3b8':o.d.col);o.r.setAttribute('stroke',gr?'#64748b':o.d.col);o.r.setAttribute('stroke-dasharray',gr?'5 3':'')}});var ph=D.phases[phase];document.getElementById('ct').textContent=ph.t;document.getElementById('cs').textContent=ph.s;
+ var movedL=D.dev.filter(function(d){return !d.safety&&phase>=d.phase}),moved=movedL.length,merged=movedL.filter(function(d){return d.merge}).length,left=D.total_mf-moved,newn=D.new.filter(function(d){return phase>=d.phase}).length;
+ document.getElementById('c1').textContent='Today’s room: '+left+' of '+D.total_mf+' devices left';document.getElementById('c2').textContent='C1 Void: '+(moved-merged+newn)+' of '+D.total_c1+' positions filled';
+ document.getElementById('barf').style.width=(phase/NP*100)+'%';history.replaceState(null,'','#'+phase)}
+function stopPlay(){playing=false;clearTimeout(timer);document.getElementById('ba').innerHTML='&#9654; Play'}
+function tick(){if(!playing)return;if(phase>=NP){stopPlay();return}show(phase+1);timer=setTimeout(tick,3600)}
+document.getElementById('bn').onclick=function(){stopPlay();show(phase+1)};document.getElementById('bp').onclick=function(){stopPlay();show(phase-1)};
+document.getElementById('b0').onclick=function(){stopPlay();show(0)};
+document.getElementById('ba').onclick=function(){if(playing){stopPlay();return}if(phase>=NP)show(0);playing=true;this.innerHTML='&#10074;&#10074; Pause';timer=setTimeout(tick,phase===0?1200:600)};
+addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();stopPlay();show(phase+1)}else if(e.key==='ArrowLeft'){stopPlay();show(phase-1)}else if(e.key==='Home')show(0);else if(e.key==='End')show(NP)});
+addEventListener('resize',fit);fit();O.forEach(paint);var h=parseInt((location.hash||'#0').slice(1),10);show(isNaN(h)?0:h,true);
+window.TR={show:show,play:function(){document.getElementById('ba').click()}};
+})();
+</script></body></html>
