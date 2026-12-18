@@ -1245,4 +1245,4 @@ function loop(){requestAnimationFrame(loop);ctl.update();R.render(sc,cam);var r=
  labs.forEach(function(l){var v=l.v.clone().project(cam);var vis=v.z<1&&(!l.g||l.g.visible)&&(near||!l.minor);l.d.style.display=vis?'block':'none';if(vis){l.d.style.left=((v.x+1)/2*r.width+r.left)+'px';l.d.style.top=((1-v.y)/2*r.height+r.top)+'px'}})}
 loop();window.EM={cam:cam,ctl:ctl,go:go};
 })();
-</script></body></html>
+</script><script>/*embed*/if(window.top!==window.self){document.querySelectorAll('a').forEach(function(a){if(/Main page/.test(a.textContent))a.style.display='none'})}</script></body></html>

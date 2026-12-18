@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync } from "node:fs";
+﻿import { readFileSync, writeFileSync } from "node:fs";
 const D = "C:/data/AI-LLM-stuff/ctp-space-expansion/drawings-pdf/html-3d-sam/c-void-380m2/";
 const SVG = "C1_Void_380m2_layers_EM_cleanroom.svg";
 const css = `:root{--ink:#161a22;--ink2:#4b5363;--line:#e3e6eb;--accent:#57068c;--soft:#f1e8fa}
@@ -54,5 +54,5 @@ const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta n
 
 <p class="note">C1 Void and Micro-fabrication layouts are drawing-derived concepts from sheet 5 of "2601209-Campus Research Opportunity Spaces.pdf", scaled from the benches drawn on the sheet, not surveyed. Tool footprints are placeholders subject to manufacturer verification. Not for construction.</p>
 </main></body></html>`;
-writeFileSync(D + "index.html", html, "utf8");
+writeFileSync(D + "contents.html", html, "utf8");
 console.log("index", html.length);
